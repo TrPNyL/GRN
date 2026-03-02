@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const games = [
   {
@@ -104,21 +105,21 @@ export default function Home() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[#0f0f0f]/80 backdrop-blur-lg border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
-            <div className="flex items-center gap-2">
+            <Link href="/" className="flex items-center gap-2">
               <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-500 to-pink-500 flex items-center justify-center">
                 <span className="text-white font-bold text-lg">G</span>
               </div>
               <span className="text-xl font-bold text-white">GRN</span>
-            </div>
+            </Link>
             <div className="hidden md:flex items-center gap-8">
+              <Link href="/about" className="text-gray-300 hover:text-white transition-colors">About</Link>
+              <Link href="/contact" className="text-gray-300 hover:text-white transition-colors">Contact</Link>
               <a href="#games" className="text-gray-300 hover:text-white transition-colors">Games</a>
               <a href="#features" className="text-gray-300 hover:text-white transition-colors">Features</a>
-              <a href="#how-it-works" className="text-gray-300 hover:text-white transition-colors">How It Works</a>
-              <a href="#contact" className="text-gray-300 hover:text-white transition-colors">Contact</a>
             </div>
-            <button className="px-6 py-2 bg-gradient-to-r from-indigo-500 to-pink-500 text-white rounded-full font-medium hover:opacity-90 transition-opacity">
+            <Link href="/games/free-fire" className="px-6 py-2 bg-gradient-to-r from-indigo-500 to-pink-500 text-white rounded-full font-medium hover:opacity-90 transition-opacity">
               Top Up Now
-            </button>
+            </Link>
           </div>
         </div>
       </nav>
@@ -141,12 +142,12 @@ export default function Home() {
               Fast, secure, and affordable game top-up services. Recharge your favorite games instantly with the most trusted platform in Nepal.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="px-8 py-4 bg-gradient-to-r from-indigo-500 to-pink-500 text-white rounded-full font-semibold text-lg hover:opacity-90 transition-opacity glow">
+              <Link href="/games/free-fire" className="px-8 py-4 bg-gradient-to-r from-indigo-500 to-pink-500 text-white rounded-full font-semibold text-lg hover:opacity-90 transition-opacity glow text-center">
                 Start Top-Up
-              </button>
-              <button className="px-8 py-4 bg-white/5 border border-white/10 text-white rounded-full font-semibold text-lg hover:bg-white/10 transition-colors">
+              </Link>
+              <a href="#games" className="px-8 py-4 bg-white/5 border border-white/10 text-white rounded-full font-semibold text-lg hover:bg-white/10 transition-colors text-center">
                 View Prices
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -163,9 +164,10 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
             {games.map((game, index) => (
-              <div
+              <Link
                 key={index}
-                className="group relative bg-[#2a2a2a] rounded-2xl p-6 cursor-pointer card-hover gradient-border"
+                href={game.name === "Free Fire" ? "/games/free-fire" : "#"}
+                className="group relative bg-[#2a2a2a] rounded-2xl p-6 cursor-pointer card-hover gradient-border block"
               >
                 {game.popular && (
                   <span className="absolute top-4 right-4 px-2 py-1 bg-pink-500/20 text-pink-400 text-xs font-medium rounded-full">
@@ -180,7 +182,7 @@ export default function Home() {
                     Top Up →
                   </span>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
