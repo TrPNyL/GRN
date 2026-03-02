@@ -22,12 +22,18 @@ The website is now a fully functional, minimalist top-up center for Gamers Repub
 - [x] **NEW**: Payment methods section (eSewa, Khalti, Bank Transfer, Cash)
 - [x] **NEW**: Call-to-action section
 - [x] **NEW**: Footer with contact info and social links
+- [x] **NEW**: About page with company story and stats
+- [x] **NEW**: Contact page with form and FAQs
+- [x] **NEW**: Free Fire top-up page with package selection
 
 ## Current Structure
 
 | File/Directory | Purpose | Status |
 |----------------|---------|--------|
 | `src/app/page.tsx` | GRN Top-Up Center homepage | ✅ Complete |
+| `src/app/about/page.tsx` | About page with company info | ✅ Complete |
+| `src/app/contact/page.tsx` | Contact page with form | ✅ Complete |
+| `src/app/games/free-fire/page.tsx` | Free Fire top-up page | ✅ Complete |
 | `src/app/layout.tsx` | Root layout with GRN metadata | ✅ Complete |
 | `src/app/globals.css` | Dark theme + custom styles | ✅ Complete |
 | `.kilocode/` | AI context & recipes | ✅ Ready |
@@ -68,3 +74,4 @@ The GRN website is complete with:
 |------|---------|
 | Initial | Template created with base setup |
 | 2026-03-02 | GRN Top-Up Center website created with all sections |
+| 2026-03-02 | Added About, Contact, and Free Fire top-up pages |
