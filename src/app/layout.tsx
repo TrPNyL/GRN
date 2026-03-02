@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "GRN - Gamers Republic Nepal | Game Top-Up Center",
+  description: "Fast, secure, and affordable game top-up services in Nepal. Recharge your favorite games instantly with GRN.",
 };
 
 export default function RootLayout({
